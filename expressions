@@ -1,0 +1,4 @@
+
+# x = input("Enter a number: ")
+y = eval(input("Enter a math expression: "))
+print(y)

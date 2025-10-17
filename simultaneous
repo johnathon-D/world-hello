@@ -1,0 +1,45 @@
+#x, y = 1, 2
+#s, d = x + y, x - y
+#print (s, d, sep="-")
+
+# best_seat = "motorbike"
+# worst_seat = "sidecar"
+
+# best_seat = "Matt"
+# worst_seat = "Patricia"
+
+# temp = best_seat
+# best_seat = worst_seat
+# worst_seat = temp
+
+# worst_seat = best_seat
+# best_seat = worst_seat
+
+# print(best_seat)
+# print(worst_seat)
+
+# x, y = 3, 4
+# print(x, y)
+
+# y, x = x, y 
+# print(x, y)
+
+# x = input()
+# print(x)
+
+# y = input()
+# print(y)
+
+# x, y = eval(input("can we get two inputs at once?"))
+# print(x, y)
+
+# def steaknshake():
+   # burgers, fries = eval(input("enter # of burgers, # of fries: "))
+    # print("You ordered", burgers, "burgers and", fries, "fries. Yum!")
+
+# x, y, z = 1, 2, 3
+# z, y, x = y, z, x
+# print(x, y, z)
+
+id = int(input("What is your student id: "))
+print(id)

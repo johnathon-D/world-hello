@@ -1,0 +1,3 @@
+x = input("Flavor? ")
+flavor = x or "vanilla"
+print("Josh favorite flavir is", flavor)
